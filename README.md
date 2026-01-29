@@ -56,7 +56,8 @@ The agent follows a **state-machine workflow**:
 
 API keys are loaded securely via environment variables.
 
-🧪 Example Questions
+
+## 🧪 Example Questions
 
 When was Pokémon Gold and Silver released?
 
@@ -64,7 +65,7 @@ Which was the first 3D Mario platformer?
 
 Was Mortal Kombat X released for PlayStation 5?
 
-📊 Results
+## 📊 Results
 
 The UdaPlay agent successfully demonstrated:
 
@@ -76,7 +77,7 @@ Automatic fallback to web search with reliable citations
 
 High confidence scores (≈0.9) for verified answers
 
-Sample Outcomes
+## ➡️ Sample Outcomes
 
 Pokémon Gold & Silver → answered via local vector DB
 
